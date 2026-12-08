@@ -39,7 +39,3 @@ Para la prueba de *scraping* (requiere conexión a internet):
 pip install requests beautifulsoup4 pandas
 python WST/main.py
 ```
-
-## Mi aporte
-
-Fue un trabajo en equipo: hice la propuesta metodológica de la primera pregunta de investigación y participé en las sesiones grupales, incluido el análisis de resultados.
